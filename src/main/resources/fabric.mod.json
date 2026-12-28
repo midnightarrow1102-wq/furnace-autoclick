@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "furnaceautoclick",
+  "version": "${version}",
+  "name": "Furnace & AutoClick",
+  "description": "Tu dong nap/rut Lo Nung & Lo Hun Khoi + Auto Click theo cooldown vu khi.",
+  "authors": ["Custom"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.custom.furnaceautoclick.FurnaceAutoClickClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
