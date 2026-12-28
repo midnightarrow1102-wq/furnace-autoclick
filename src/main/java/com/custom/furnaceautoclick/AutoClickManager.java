@@ -42,7 +42,7 @@ public class AutoClickManager {
         HitResult target = client.crosshairTarget;
 
         if (target == null || target.getType() == HitResult.Type.MISS) {
-            player.resetLastAttackedTicks();
+            player.resetTicksSinceLastAttack();
             player.swingHand(Hand.MAIN_HAND);
             return;
         }
@@ -60,7 +60,7 @@ public class AutoClickManager {
             if (!client.world.getBlockState(pos).isAir()) {
                 interaction.attackBlock(pos, blockHit.getSide());
             }
-            player.resetLastAttackedTicks();
+            player.resetTicksSinceLastAttack();
             player.swingHand(Hand.MAIN_HAND);
         }
     }
